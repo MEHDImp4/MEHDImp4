@@ -6,7 +6,8 @@
   <a href="https://mehdidiouri.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/diouri-mehdi"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:mehdidiouri17@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
-  <a href="./CV.md"><strong>CV / Technical profile</strong></a>
+  <a href="./assets/Mehdi_Diouri_Technical_Profile.pdf"><strong>CV (PDF)</strong></a> &nbsp;·&nbsp;
+  <a href="./CV.md">Technical profile</a>
 </p>
 
 ## About me
