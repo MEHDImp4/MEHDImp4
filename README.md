@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mehdi Diouri — Full-stack developer, computer science student. Web, mobile, data and AI." />
+  <img src="./assets/profile-banner.jpg" width="100%" alt="Mehdi Diouri — Full-stack developer, computer science student. Web, mobile, data and AI." />
 </p>
 
 <p align="center">
