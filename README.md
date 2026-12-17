@@ -1,24 +1,70 @@
-# Mehdi Diouri
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mehdi Diouri — Full-stack developer, computer science student. Web, mobile, data and AI." />
+</p>
 
-**Full-stack developer | Web and mobile applications**
+<p align="center">
+  <a href="https://mehdidiouri.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/diouri-mehdi"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:mehdidiouri17@gmail.com"><strong>Email</strong></a>
+</p>
 
-I build software across the stack: polished interfaces, reliable APIs, data layers, and deployment. I’m studying Computer Science and Networking Engineering (3IIR) at EMSI in Morocco.
+## About me
 
-I care about clear architecture and making products practical to use, run, and maintain.
+I'm a software developer and fourth-year Computer Science and Networking Engineering student at **EMSI, Morocco**, with a growing focus on **Data & Artificial Intelligence**.
 
-## Selected work
+I enjoy building complete products — from the user interface and backend architecture to databases, automated tests and deployment. I'm particularly interested in self-hosted software, mobile experiences and practical AI applications.
 
-- **[Pulse](https://github.com/MEHDImp4/pulse)** — Discord music bot with per-server queues, interactive playback controls, and Docker support. *TypeScript · discord.js · Docker*
-- **[FINORA](https://github.com/MEHDImp4/FINORA)** — Android client for Jellyfin with offline-ready playback. *Expo · React Native · TypeScript*
-- **[DepanceAPP](https://github.com/MEHDImp4/DepanceAPP)** — Self-hosted personal finance app for budgets, recurring transactions, analytics, and encrypted backups. *React · TypeScript · Express · Prisma · MariaDB*
-- **[JobTechSolution](https://github.com/MEHDImp4/JobTechSolution)** — Recruitment platform covering job offers, applications, interviews, and candidate evaluation. *Django · React · TypeScript*
+**Currently exploring:** machine learning, data engineering and AI-assisted applications.
 
-## Technologies
+## Selected projects
 
-**Frontend:** React, React Native, TypeScript  
-**Backend:** Node.js, Express, Python, Django, C#, ASP.NET Core  
-**Data and delivery:** PostgreSQL, MariaDB, SQL Server, Docker, GitHub Actions
+| Project | What it does | Technologies |
+| :--- | :--- | :--- |
+| [**FINORA**](https://github.com/MEHDImp4/FINORA) | Cinematic Jellyfin mobile client with offline downloads and a privacy-focused experience. | React Native · Expo · TypeScript |
+| [**GameSync**](https://github.com/MEHDImp4/GameSync) | Experimental self-hosted game-save synchronization across Windows and Linux, with revision history and conflict handling. | Rust · Tauri · React · Docker |
+| [**Pulse**](https://github.com/MEHDImp4/pulse) | Self-hosted Discord music bot with interactive playback, playlists and an optional web dashboard. | TypeScript · discord.js · Docker |
+| [**DepanceAPP**](https://github.com/MEHDImp4/DepanceAPP) | Self-hosted personal finance manager with budgeting, analytics and optional encrypted backups. | React · Express · Prisma · MariaDB |
+| [**JobTech**](https://github.com/MEHDImp4/JobTechSolution) | Recruitment management platform with dashboards and optional AI-assisted CV summaries. | Django · React · MySQL · NVIDIA NIM |
+| [**Tastify**](https://github.com/MEHDImp4/TastifyPFA) | Restaurant operations platform with customer ordering, back-office tools and real-time workflows. | Django · React · Redis · Celery |
 
-## Connect
+[Explore all public repositories →](https://github.com/MEHDImp4?tab=repositories)
 
-[Portfolio](https://mehdidiouri.dev/) · [LinkedIn](https://linkedin.com/in/diouri-mehdi) · [Email](mailto:mehdidiouri17@gmail.com)
+## Technology stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,c,cpp,rust" alt="TypeScript, JavaScript, Python, Java, C#, C, C++, Rust" />
+
+**Web, mobile & backend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,dotnet,tauri" alt="React, Next.js, Node.js, Express, Django, .NET, Tauri" />
+
+React Native · Expo · REST APIs
+
+**Databases & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,docker,linux,githubactions,git" alt="PostgreSQL, MySQL, MongoDB, Redis, Prisma, Docker, Linux, GitHub Actions, Git" />
+
+MariaDB · SQL Server · Docker Compose · Self-hosting
+
+**Data & AI — learning and experimentation**
+
+Python · Data analysis · Machine learning · AI integration
+
+## Engineering interests
+
+- Building maintainable, practical applications with clear architecture.
+- Designing systems that are easy to deploy, test and operate.
+- Exploring data-driven features and applied artificial intelligence.
+
+## GitHub activity
+
+[Contribution history](https://github.com/MEHDImp4?tab=overview#user-activity-overview) · [Repositories](https://github.com/MEHDImp4?tab=repositories)
+
+---
+
+<p align="center">
+  Open to collaborations and software engineering opportunities.
+  <br />
+  <a href="https://mehdidiouri.dev/">mehdidiouri.dev</a>
+</p>
